@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AI Insights - Beyond Tomorrow</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav>
+        <div class="logo">AI Insights</div>
+        <ul class="nav-links">
+            <li><a href="#about">About</a></li>
+            <li><a href="pages/articles.html">Articles</a></li>
+            <li><a href="pages/topics.html">Topics</a></li>
+            <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a href="#contact" class="cta-button">Subscribe →</a>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="status-badge">
+            <div class="status-dot"></div>
+            New articles weekly, 1000+ subscribers
+        </div>
+        <h1>AI Intelligence Hub</h1>
+        <div class="subtitle">Beyond <span class="star">✦</span> Tomorrow.</div>
+        <div class="tagline">Powered by Innovation.</div>
+        <p>Exploring the cutting-edge world of artificial intelligence, machine learning, and the future of technology through deep insights and practical applications.</p>
+        <a href="pages/articles.html" class="cta-button">Explore Articles →</a>
+    </section>
+
+    <!-- About Section -->
+    <section class="section" id="about">
+        <div class="section-header">
+            <div class="section-tag">Why Read</div>
+            <h2 class="section-title">Experience The Power Of AI Knowledge</h2>
+            <p class="section-subtitle">Discover insights that drive innovation and transform understanding</p>
+        </div>
+        
+        <div class="cards-grid">
+            <div class="card">
+                <div class="card-icon">🧠</div>
+                <h3>Deep Learning Insights</h3>
+                <p>Explore comprehensive analyses of neural networks, deep learning architectures, and breakthrough research that's shaping the future of AI.</p>
+            </div>
+            
+            <div class="card">
+                <div class="card-icon">⚡</div>
+                <h3>Practical Applications</h3>
+                <p>Real-world case studies and implementations across industries, from healthcare to finance, showing AI's transformative impact.</p>
+            </div>
+            
+            <div class="card">
+                <div class="card-icon">👥</div>
+                <h3>Community Insights</h3>
+                <p>Connect with fellow AI enthusiasts, researchers, and practitioners through discussions and collaborative learning experiences.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Research -->
+    <section class="section projects-section" id="research">
+        <div class="section-header">
+            <div class="section-tag">Latest Research</div>
+            <h2 class="section-title">Recent Papers, Notable Impact</h2>
+        </div>
+        
+        <div class="project-showcase">
+            <div>
+                <ul class="project-list">
+                    <li class="project-item" onclick="selectProject('transformer')">
+                        <div class="project-title">Transformer Evolution</div>
+                        <div class="project-desc">Revolutionary attention mechanisms transforming NLP and beyond.</div>
+                    </li>
+                    
+                    <li class="project-item" onclick="selectProject('multimodal')">
+                        <div class="project-title">Multimodal AI</div>
+                        <div class="project-desc">47% improvement in cross-modal understanding capabilities.</div>
+                    </li>
+                    
+                    <li class="project-item" onclick="selectProject('efficiency')">
+                        <div class="project-title">Model Efficiency</div>
+                        <div class="project-desc">62% reduction in computational requirements while maintaining accuracy.</div>
+                    </li>
+                </ul>
+            </div>
+            
+            <div class="project-visual">
+                <div class="visual-content">
+                    <div class="ai-visual">🤖</div>
+                    <h3 id="current-project">Transformer Evolution</h3>
+                    <p>Advanced neural architectures revolutionizing how machines understand and generate human language.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Tools & Services -->
+    <section class="section" id="tools">
+        <div class="section-header">
+            <div class="section-tag">Resources</div>
+            <h2 class="section-title">Tools That Drive Innovation</h2>
+            <p class="section-subtitle">Comprehensive resources for AI development and research</p>
+        </div>
+        
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-visual">
+                    <div class="code-snippet">
+class AIModel:<br>
+&nbsp;&nbsp;def __init__(self):<br>
+&nbsp;&nbsp;&nbsp;&nbsp;self.layers = []<br>
+&nbsp;&nbsp;def train(self, data):<br>
+&nbsp;&nbsp;&nbsp;&nbsp;return optimize(data)
+                    </div>
+                </div>
+                <h3>Code Tutorials</h3>
+                <p>Step-by-step implementation guides for building AI models from scratch using popular frameworks.</p>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-visual">
+                    <div class="automation-flow">
+                        <div class="flow-item">Data</div>
+                        <div>→</div>
+                        <div class="flow-item">Process</div>
+                        <div>→</div>
+                        <div class="flow-item">AI</div>
+                    </div>
+                </div>
+                <h3>Workflow Automation</h3>
+                <p>Intelligent automation solutions that streamline data processing and model deployment pipelines.</p>
+            </div>
+            
+            <div class="service-card">
+                <div class="service-visual">
+                    <div style="font-size: 4rem;">📊</div>
+                </div>
+                <h3>Analytics Dashboard</h3>
+                <p>Comprehensive analytics tools for tracking model performance and gaining insights from AI implementations.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Blog Posts -->
+    <section class="section" id="posts">
+        <div class="section-header">
+            <div class="section-tag">Latest Posts</div>
+            <h2 class="section-title">Recent Articles & Insights</h2>
+            <p class="section-subtitle">Stay updated with the latest developments in AI and machine learning</p>
+        </div>
+        
+        <div class="blog-posts">
+            <article class="blog-post">
+                <div class="post-image">🚀</div>
+                <div class="post-content">
+                    <div class="post-date">Aug 20, 2025</div>
+                    <h3 class="post-title">The Future of Large Language Models</h3>
+                    <p class="post-excerpt">Exploring the next generation of LLMs and their potential impact on various industries, from creative writing to scientific research.</p>
+                    <a href="#" class="read-more">Read More →</a>
+                </div>
+            </article>
+            
+            <article class="blog-post">
+                <div class="post-image">🔬</div>
+                <div class="post-content">
+                    <div class="post-date">Aug 18, 2025</div>
+                    <h3 class="post-title">AI in Scientific Discovery</h3>
+                    <p class="post-excerpt">How artificial intelligence is accelerating breakthroughs in physics, chemistry, and biology through advanced pattern recognition.</p>
+                    <a href="#" class="read-more">Read More →</a>
+                </div>
+            </article>
+            
+            <article class="blog-post">
+                <div class="post-image">🎨</div>
+                <div class="post-content">
+                    <div class="post-date">Aug 15, 2025</div>
+                    <h3 class="post-title">Creative AI: Art Meets Algorithm</h3>
+                    <p class="post-excerpt">The intersection of artificial intelligence and creativity, exploring how AI tools are transforming the landscape of digital art.</p>
+                    <a href="#" class="read-more">Read More →</a>
+                </div>
+            </article>
+            
+            <article class="blog-post">
+                <div class="post-image">🏥</div>
+                <div class="post-content">
+                    <div class="post-date">Aug 12, 2025</div>
+                    <h3 class="post-title">AI-Powered Healthcare Revolution</h3>
+                    <p class="post-excerpt">Examining how machine learning algorithms are revolutionizing medical diagnosis, drug discovery, and personalized treatment plans.</p>
+                    <a href="#" class="read-more">Read More →</a>
+                </div>
+            </article>
+            
+            <article class="blog-post">
+                <div class="post-image">🌍</div>
+                <div class="post-content">
+                    <div class="post-date">Aug 10, 2025</div>
+                    <h3 class="post-title">Sustainable AI: Green Computing</h3>
+                    <p class="post-excerpt">Addressing the environmental impact of AI systems and exploring sustainable approaches to machine learning infrastructure.</p>
+                    <a href="#" class="read-more">Read More →</a>
+                </div>
+            </article>
+            
+            <article class="blog-post">
+                <div class="post-image">🔒</div>
+                <div class="post-content">
+                    <div class="post-date">Aug 8, 2025</div>
+                    <h3 class="post-title">AI Ethics and Privacy</h3>
+                    <p class="post-excerpt">Navigating the complex landscape of AI ethics, data privacy, and responsible development practices in the modern era.</p>
+                    <a href="#" class="read-more">Read More →</a>
+                </div>
+            </article>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="section" id="contact">
+        <div class="section-header">
+            <div class="section-tag">Get In Touch</div>
+            <h2 class="section-title">Ready to Explore AI Together?</h2>
+            <p class="section-subtitle">Join our community of AI enthusiasts and stay ahead of the curve</p>
+        </div>
+        
+        <div class="contact-content">
+            <div class="contact-info">
+                <div class="contact-item">
+                    <i class="fas fa-envelope"></i>
+                    <div>
+                        <h3>Email Us</h3>
+                        <p>hello@aiinsights.com</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-map-marker-alt"></i>
+                    <div>
+                        <h3>Visit Us</h3>
+                        <p>AI Innovation Hub, Tech District</p>
+                    </div>
+                </div>
+                <div class="contact-item">
+                    <i class="fas fa-phone"></i>
+                    <div>
+                        <h3>Call Us</h3>
+                        <p>+1 (555) AI-INSIGHT</p>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="contact-form">
+                <form>
+                    <div class="form-group">
+                        <input type="text" placeholder="Your Name" required>
+                    </div>
+                    <div class="form-group">
+                        <input type="email" placeholder="Your Email" required>
+                    </div>
+                    <div class="form-group">
+                        <textarea placeholder="Your Message" rows="5" required></textarea>
+                    </div>
+                    <button type="submit" class="cta-button">Send Message</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-content">
+            <div class="footer-section">
+                <div class="footer-logo">
+                    <i class="fas fa-brain"></i>
+                    <span>AI Insights</span>
+                </div>
+                <p>Exploring the cutting-edge world of artificial intelligence and machine learning through deep insights and practical applications.</p>
+                <div class="social-links">
+                    <a href="#"><i class="fab fa-twitter"></i></a>
+                    <a href="#"><i class="fab fa-linkedin"></i></a>
+                    <a href="#"><i class="fab fa-github"></i></a>
+                    <a href="#"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="#about">About Us</a></li>
+                    <li><a href="#research">Research</a></li>
+                    <li><a href="#tools">Tools</a></li>
+                    <li><a href="#posts">Blog</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Resources</h3>
+                <ul>
+                    <li><a href="#">AI Tutorials</a></li>
+                    <li><a href="#">Research Papers</a></li>
+                    <li><a href="#">Case Studies</a></li>
+                    <li><a href="#">Newsletter</a></li>
+                    <li><a href="#">Events</a></li>
+                </ul>
+            </div>
+            
+            <div class="footer-section">
+                <h3>Newsletter</h3>
+                <p>Stay updated with the latest AI insights and breakthroughs.</p>
+                <div class="newsletter-form">
+                    <input type="email" placeholder="Enter your email">
+                    <button type="submit"><i class="fas fa-paper-plane"></i></button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="footer-bottom">
+            <div class="footer-bottom-content">
+                <p>&copy; 2025 AI Insights. All rights reserved.</p>
+                <div class="footer-bottom-links">
+                    <a href="#">Privacy Policy</a>
+                    <a href="#">Terms of Service</a>
+                    <a href="#">Cookie Policy</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
